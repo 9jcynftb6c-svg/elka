@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "regions": ["fra1"],
+  "builds": [{ "src": "elka.js", "use": "@vercel/node" }],
+  "routes": [{ "src": "/(.*)", "dest": "/elka.js" }]
+}
